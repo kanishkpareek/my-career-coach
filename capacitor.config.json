@@ -1,0 +1,9 @@
+{
+  "appId": "com.edumilestones.mycareercoach",
+  "appName": "My carer Coach",
+  "webDir": "www",
+  "server": {
+    "url": "https://careertest.edumilestones.com/mobile-app/",
+    "cleartext": false
+  }
+}
