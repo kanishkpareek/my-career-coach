@@ -1,9 +1,21 @@
 {
-  "appId": "com.edumilestones.mycareercoach",
+  "appId": "com.edumilestones.my.career.coach",
   "appName": "My carer Coach",
   "webDir": "www",
   "server": {
     "url": "https://careertest.edumilestones.com/mobile-app/",
     "cleartext": false
+  },
+  "plugins": {
+    "CapacitorUpdater": {
+      "appId": "com.edumilestones.my.career.coach",
+      "version": "0.0.0",
+      "autoUpdate": true,
+      "directUpdate": "always",
+      "autoSplashscreen": true
+    },
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
   }
 }
